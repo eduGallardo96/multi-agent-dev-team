@@ -2,7 +2,7 @@
 
 Sistema web de ingeniería agéntica desplegado en arquitectura serverless que coordina tres agentes autónomos para descomponer requisitos técnicos, generar implementaciones y auditar resultados en un bucle iterativo con persistencia de estado en PostgreSQL.
 
-**Demo en vivo:** [https://TU-PROYECTO.vercel.app](https://TU-PROYECTO.vercel.app)
+**Demo en vivo:** [Proyecto en vivo](https://multi-agent-dev-team.vercel.app/)
 
 ---
 

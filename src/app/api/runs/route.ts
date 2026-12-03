@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { executeMultiAgentRun } from "@/agents/runner";
 
+export const maxDuration = 60;
+
 const createRunSchema = z.object({
   prompt: z.string().trim().min(5, "Escribe una petición de al menos 5 caracteres").max(2000),
   maxRetriesPerTask: z.number().int().min(1).max(5).optional().default(3),
